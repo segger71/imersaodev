@@ -1,0 +1,32 @@
+[
+{
+    "nome":"JavaScript",
+    "descricao": "O JS e a linguagem da Web.",
+    "ano": 1995,
+    "link": "https://www.javascript.com/"
+},
+{
+    "nome":"Python",
+    "descricao": "O Python e a linguagem da ciencia de dados e IA.",
+    "ano": 1991,
+    "link": "https://www.python.org/pt-br/"
+},
+{
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação versátil e orientada a objetos, muito usada em aplicações corporativas.",
+    "ano": 1995,
+    "link": "https://www.java.com/"
+},
+{
+    "nome": "C#",
+    "descricao": "C# (C Sharp) é uma linguagem moderna da Microsoft para desenvolvimento de aplicações Windows, web e jogos.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/"
+}
+]

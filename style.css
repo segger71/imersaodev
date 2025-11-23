@@ -1,0 +1,60 @@
+body {
+    background-color: darkcyan;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding-bottom: 100px; /* Espaço para o rodapé fixo */
+}
+
+.header-container {
+    background-color: #006969;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-container h1 {
+    margin: 0 0 15px 0;
+}
+
+#search-input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#search-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #004a4a;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.footer-container {
+    background-color: #006969;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-container a {
+    color: white;
+    text-decoration: none;
+}
